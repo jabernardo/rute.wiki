@@ -7,3 +7,12 @@ A Simple Router for Deno
 ## Prerequisites
 
 - deno ^0.39.0
+
+## Run this example
+Here is an basic application using `rute`
+
+```sh
+
+deno run --allow-net --allow-read https://raw.githubusercontent.com/jabernardo/rute/master/example/app.ts
+
+```
