@@ -9,7 +9,7 @@ A Simple Router for Deno
 - deno ^0.39.0
 
 ## Run this example
-Here is an basic application using `rute`
+Here is a basic application using `rute`
 
 ```sh
 
