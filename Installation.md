@@ -9,8 +9,7 @@ import { Rute, Request, Response, Middleware, Next } from "https://raw.githubuse
 ### Versions
 
 - `master` - Latest version
-- `0.x` - Beta
-- `0.1` - Milestone for now
+- `0.x` - Alpha
 
 ### Example
 
