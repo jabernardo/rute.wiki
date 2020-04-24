@@ -27,3 +27,27 @@ app.use(async (req: Request, res: Response, n: Next) => {
 
 ```
 
+## Routing
+
+### Basic route 
+```ts
+app.all("/", async (req: Request, res: Response) => {
+// ...todo
+});
+```
+
+```ts
+app.all("/about", async (req: Request, res: Response) => {
+// ...todo
+});
+```
+
+### Patterns
+
+```ts
+app.all("/categories/{category}", async (req: Request, res: Response) => {
+  res.set(`Showing results for ${ req.params("category") }...`);
+});
+```
+
+All url arguments value could be found on request object params function. 
