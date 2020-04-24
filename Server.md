@@ -53,7 +53,7 @@ app.all("/categories/{category}", async (req: Request, res: Response) => {
 All url arguments value could be found on request object params function. 
 
 
-## Using RegExp for routes
+### Using RegExp for routes
 
 ```ts
 app.all("/categories/{category}/pages/{page:([0-9]+)}", (req: Request, res: Response) => {
