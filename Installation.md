@@ -2,19 +2,19 @@
 
 ```ts
 
-import { Rute, Request, Response, Middleware, Next } from "https://raw.githubusercontent.com/jabernardo/rute/{version}/mod.ts";
+import { Server, Request, Response, Middleware, Next } from "https://raw.githubusercontent.com/jabernardo/rute/{version}/mod.ts";
 
 ```
 
 ### Versions
 
-- `master` - Latest version
+- `0.1` - Deprecated version
 - `0.x` - Alpha
 
 ### Example
 
 ```ts
 
-import { Rute, Request, Response, Middleware, Next } from "https://raw.githubusercontent.com/jabernardo/rute/master/mod.ts";
+deno run --allow-net --allow-read https://raw.githubusercontent.com/jabernardo/rute/0.x/example/basic/app.ts
 
 ```
