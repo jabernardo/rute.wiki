@@ -9,7 +9,7 @@ import { Server, Request, Response, Middleware, Next } from "https://raw.githubu
 ### Versions
 
 - `0.1` - Deprecated version
-- `0.x` - Alpha
+- `0.x` - Development branch for version 0
 
 ### Example
 
