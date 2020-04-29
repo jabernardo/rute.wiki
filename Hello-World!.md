@@ -2,9 +2,9 @@
 
 ```ts
 
-import { Rute, Request, Response } from "https://raw.githubusercontent.com/jabernardo/rute/master/mod.ts";
+import { Server, Request, Response } from "https://raw.githubusercontent.com/jabernardo/rute/0.x/mod.ts";
 
-const app: Rute = new Rute();
+const app: Server = new Server();
 
 app.get("/", (req: Request, res: Response) => {
   res.set({"message": "Hello World!"});
