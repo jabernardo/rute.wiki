@@ -3,9 +3,9 @@
 ## Initializing Server
 
 ```ts
-import { Rute, Request, Response, Middleware, Next, HTTP } from "../mod.ts";
+import { Server, Request, Response, Middleware, Next, HTTP } from "../mod.ts";
 
-const app: Rute = new Rute();
+const app: Server = new Server();
 ```
 ## Static Server
 
