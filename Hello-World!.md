@@ -2,7 +2,7 @@
 
 ```ts
 
-import { Server, Request, Response } from "https://raw.githubusercontent.com/jabernardo/rute/0.x/mod.ts";
+import { Server, Request, Response } from "https://raw.githubusercontent.com/jabernardo/rute/master/mod.ts";
 
 const app: Server = new Server();
 
