@@ -1,4 +1,4 @@
-## Installation
+## Import rute to your project
 
 ```ts
 
