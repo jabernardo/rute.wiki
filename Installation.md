@@ -1,7 +1,5 @@
 ## Installation
 
-## Installation
-
 ```ts
 
 import { Server, Request, Response, Middleware, Next } from "https://raw.githubusercontent.com/jabernardo/rute/{release}/mod.ts";
